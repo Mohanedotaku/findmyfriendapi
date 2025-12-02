@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "yE4WmdNfoxls+b7EWgAOwEKMYSwKoujgu+6Eh2N3E4A=",
+  "Source": "findmyfriendapi",
+  "BasePath": "_content/findmyfriendapi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
